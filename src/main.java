@@ -12,6 +12,7 @@ public class Exercicio2 {
         double outroBilhete;
         boolean continuar = true;
         double opcao;
+        // nova varoavel para teste no git 
         
         do {
             System.out.println("========== MENU DE TRANSPORTE ==========");
